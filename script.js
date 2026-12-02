@@ -170,7 +170,7 @@ window.addEventListener('scroll', () => {
 // Text changing animation
 function changeText() {
     const changingText = document.getElementById('changing-text');
-    const texts = ['Web Developer', 'Front End Developer'];
+    const texts = ['Web Developer', 'Front End Developer', 'Al/ML Engineer'];
     let currentIndex = 0;
     
     function updateText() {
